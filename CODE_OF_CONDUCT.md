@@ -26,7 +26,7 @@ We pledge to make participation in this project a respectful, harassment-free ex
 
 ### Enforcement
 
-Instances of unacceptable behavior may be reported to the project maintainer. All complaints will be reviewed and investigated promptly and fairly.
+Instances of unacceptable behavior may be reported privately to the project maintainer through the repo's Security tab ("Report a vulnerability"). All complaints will be reviewed and investigated promptly and fairly.
 
 Project maintainers have the right and responsibility to remove, edit, or reject comments, commits, code, issues, and other contributions that are not aligned to this Code of Conduct.
 
